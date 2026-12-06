@@ -11,15 +11,16 @@ Hoja de ruta de desarrollo y despliegue del entorno de terminal soviético-espac
 
 ## Fases de Desarrollo
 
-### Fase 1: Arquitectura y Repositorio Dotfiles (En curso)
+### Fase 1: Arquitectura y Repositorio Dotfiles (Completada)
 - [x] Generar logo ASCII personalizado de la hoz y el martillo (`ascii_logo.txt`) y calibrar `fastfetch`.
 - [x] Modularizar `config.fish` separando funciones en `~/.config/fish/functions/`.
 - [x] Integrar indicador de rama Git (``) y entorno virtual Python (`⚙`) en `fish_prompt`.
-- [ ] Crear estructura de repositorio Git (`evm84-dotfiles`) con carpetas para `fish`, `fastfetch` y esquema `URSS.colorscheme` de Konsole.
-- [ ] Crear script de despliegue (`install.sh` o enlaces simbólicos) para instalar en nuevas máquinas o compartir con amigos.
+- [x] Crear estructura de repositorio Git (`evm84-dotfiles`) con carpetas para `fish`, `fastfetch` y esquema `URSS.colorscheme` de Konsole.
+- [x] Crear script de despliegue (`install.sh`) portable con copias de seguridad automáticas (`.bak`).
+- [x] Publicar repositorio en GitHub (`CraquerPianist2/evm84-dotfiles`) y documentar con `README.md`.
 
-### Fase 2: Telemetría y Prompt Avanzado
-- [ ] Implementar `fish_right_prompt.fish` con reloj orbital (`HH:MM:SS`) y medidor de duración (`2`) para comandos lentos.
+### Fase 2: Telemetría y Prompt Avanzado (En curso)
+- [ ] Implementar `fish_right_prompt.fish` con reloj orbital (`HH:MM:SS`) y medidor de duración (`0`) para comandos lentos.
 - [ ] Añadir indicador visual de estado de red/VPN o trabajos en segundo plano (`jobs`).
 
 ### Fase 3: Experiencia de Arranque y Comisariado
